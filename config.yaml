@@ -1,0 +1,22 @@
+# No secrets in this file.
+paths:
+  raw: data/raw
+  parsed: data/parsed
+  chunks: data/chunks
+  indexes: data/indexes
+  eval_questions: eval/questions.jsonl
+
+embedding:
+  model: nomic-embed-text
+  ollama_url: http://localhost:11434/api/embed
+  doc_prefix: "search_document: "
+  query_prefix: "search_query: "
+  batch_size: 32
+
+chunking:
+  strategy: fixed
+  size: 1000      # characters
+  overlap: 150    # characters
+
+retrieval:
+  k: 5

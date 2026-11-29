@@ -1,0 +1,22 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Data: books are large/copyrighted, everything else is regenerable
+data/raw/*
+data/parsed/*
+data/chunks/*
+data/indexes/*
+!data/raw/.gitkeep
+!data/parsed/.gitkeep
+!data/chunks/.gitkeep
+!data/indexes/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+MIMIR/
